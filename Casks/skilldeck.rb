@@ -1,6 +1,6 @@
 cask "skilldeck" do
-  version "0.2.0"
-  sha256 "44632e62b92cb5b72565b4100aadf97e804bbc1cfbf7071b6e7ede0af4e77df0"
+  version "0.2.1"
+  sha256 "1716536b7a833d16e91673729959abfb09ee513a1e18485dfecedb40a58f6ba7"
 
   url "https://github.com/crossoverJie/SkillDeck/releases/download/v#{version}/SkillDeck-v#{version}-universal.zip"
   name "SkillDeck"
